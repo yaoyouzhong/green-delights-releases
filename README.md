@@ -9,14 +9,14 @@
 把植物养在生活里，把照护记在手机里。<br />
 从一盆绿萝开始，慢慢拥有自己的小小花园。
 
-**[↓ 下载 Android 正式版](https://github.com/yaoyouzhong/green-delights-releases/releases/download/v1.0.0/green-delights-v1.0.0-10044-arm64.apk)**　·　[版本说明](https://github.com/yaoyouzhong/green-delights-releases/releases/tag/v1.0.0)　·　[反馈问题](https://github.com/yaoyouzhong/green-delights-releases/issues)
+**[↓ 下载 Android 正式版](https://github.com/yaoyouzhong/green-delights-releases/releases/download/v1.0.1/green-delights-v1.0.1-10047-arm64.apk)**　·　[版本说明](https://github.com/yaoyouzhong/green-delights-releases/releases/tag/v1.0.1)　·　[反馈问题](https://github.com/yaoyouzhong/green-delights-releases/issues)
 
-`Android 7.0+`　`arm64-v8a`　`手机本地运行`　`v1.0.0`
+`Android 7.0+`　`arm64-v8a`　`手机本地运行`　`v1.0.1`
 
 </div>
 
 > [!NOTE]
-> 这是 Android 独立版的首个正式版本，通过 GitHub 分发 APK。植物与照护记录保存在手机本地，天气与大模型按需自行配置。本仓库提供说明和安装包，应用源码保持私有。
+> 这是 Android 独立版的正式版本，通过 GitHub 分发 APK。植物与照护记录保存在手机本地，天气与大模型按需自行配置。本仓库提供说明和安装包，应用源码保持私有。
 
 ## 🎬 48 秒了解怡红快绿
 
@@ -28,11 +28,11 @@ https://github.com/user-attachments/assets/ed22c060-304f-488a-8452-3932e1344db6
 
 从今日照护、诊断与复查，到植物档案和本地备份，看看日常照护如何串起来。界面使用固定演示数据。
 
-## v1.0.0：把日常照护留在手机里
+## v1.0.1：和风天气接口升级
 
-- **首页更清楚：** 摘要和天气放在一起，统计按颜色区分，天气去掉重复标题，左侧天气与湿度、右侧突出温度，更新时间独立一行，地点栏与底栏更轻。
-- **浇水按需参考：** 默认关闭普通浇水提醒；关闭“浇水参考”后，首页也会隐藏对应内容。高风险和暂缓照护提示保留。
-- **复查按需展开：** 首页诊断复查说明默认折叠，点击“查看复查详情”再读完整内容。
+- 今日照护与天气诊断接入和风天气新版接口，原有专属 API Host 无需更换。
+- 天气卡只显示简短来源，点按可查看完整归因，不再把长网址堆在卡片上。
+- 保留 Open-Meteo 备用天气，避免将缺失的降水数据显示为无雨。
 
 <p align="center">
 <img src="assets/today.png" alt="新版今日照护：摘要、彩色统计、天气与轻量导航。固定演示数据。" width="30%" />
@@ -70,15 +70,15 @@ https://github.com/user-attachments/assets/ed22c060-304f-488a-8452-3932e1344db6
 
 | 当前安装包 | |
 | :--- | :--- |
-| **版本** | `v1.0.0` · 首个正式版 |
+| **版本** | `v1.0.1` · 正式版 |
 | **适用设备** | Android 7.0 及以上，arm64-v8a |
-| **大小 / 构建号** | 约 22.5 MiB / `10044` |
-| **安装包** | [下载 APK](https://github.com/yaoyouzhong/green-delights-releases/releases/download/v1.0.0/green-delights-v1.0.0-10044-arm64.apk) |
-| **下载校验** | [SHA-256 清单](https://github.com/yaoyouzhong/green-delights-releases/releases/download/v1.0.0/SHA256SUMS.txt) |
+| **大小 / 构建号** | 约 22.5 MiB / `10047` |
+| **安装包** | [下载 APK](https://github.com/yaoyouzhong/green-delights-releases/releases/download/v1.0.1/green-delights-v1.0.1-10047-arm64.apk) |
+| **下载校验** | [SHA-256 清单](https://github.com/yaoyouzhong/green-delights-releases/releases/download/v1.0.1/SHA256SUMS.txt) |
 
 **第一次安装：** 下载 APK，在手机上打开，按 Android 提示允许该文件来源安装。GitHub 自动生成的 “Source code” 压缩包只有分发材料，不是安装包。
 
-**从旧版升级：** 先在“备份恢复”中导出备份，并保存到手机之外。保留旧 App，直接覆盖安装；不要先卸载。本包与旧版使用同一签名，构建号为 `10044`，如果你已安装更高构建号，请保留现有版本。
+**从旧版升级：** 先在“备份恢复”中导出备份，并保存到手机之外。保留旧 App，直接覆盖安装；不要先卸载。本包与旧版使用同一签名，构建号为 `10047`，如果你已安装更高构建号，请保留现有版本。
 
 <details>
 <summary><strong>如何核对下载文件？</strong></summary>
@@ -86,7 +86,7 @@ https://github.com/user-attachments/assets/ed22c060-304f-488a-8452-3932e1344db6
 下载 APK 和 `SHA256SUMS.txt`。在 Windows PowerShell 中运行下面的命令，将输出的 SHA-256 与清单中的 APK 项比较：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\green-delights-v1.0.0-10044-arm64.apk
+Get-FileHash -Algorithm SHA256 .\green-delights-v1.0.1-10047-arm64.apk
 ```
 
 </details>
@@ -104,7 +104,7 @@ Get-FileHash -Algorithm SHA256 .\green-delights-v1.0.0-10044-arm64.apk
 
 | 能力 | 配置 |
 | :--- | :--- |
-| QWeather | API Host、项目 ID、凭据 ID、私钥 |
+| QWeather | API Host、项目 ID、凭据 ID、私钥；如服务提示鉴权失败，再核对开发者 ID |
 | 视觉大模型 | 支持图片输入的 OpenAI-compatible base URL、model、API key |
 
 建议使用服务商提供的 HTTPS 接口。凭据由你自行申请和保管，服务可用性、额度和费用由相应服务商决定。App 不内置开发者凭据，也不要求把凭据发给项目维护者。
